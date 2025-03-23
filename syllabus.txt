@@ -1,0 +1,17 @@
+1. Printing 
+2. Arithmetic Operation
+3. Conditions 
+	3.1 Pass Fail Project
+	3.2 Grading System
+4. Loop
+	4.1 Addition of a series of numbers
+	4.2 Multiplication of a series of numbers
+	4.3 Leap year
+5. LCM, GCD
+6. Pattern
+
+Extras : 
+# Commenting
+# Highlighting
+# New Line
+# Tab Line
