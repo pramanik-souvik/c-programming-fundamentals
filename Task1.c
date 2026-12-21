@@ -1,10 +1,10 @@
 /// Task-1
 /*
 Print this:
-    Name: Adrik Sarker
-    Birth Date: 28 , June , 2006
-    Adress: Sultanabad,\"Rajshahi\"\n
-    E-mail: adrik.sexy@pornhub.cock\n
+    Name: Jane Doe
+    Birth Date: 01 , January , 2000
+    Adress: 123 Example Road,\"Sample City\"\n
+    E-mail: jane.doe@example.com\n
     ****    ****    ****    ****
 */
 
@@ -12,10 +12,10 @@ Print this:
 
 int main()
 {
-    printf("Name: Adrik Sarker\n");                                     // new line
-    printf("Birth Date: 28 , June , 2006\n");                        // new line
-    printf("Adress: Sultanabad,\"Rajshahi\"\n");                  // new line, handle critical sings
-    printf("E-mail: adrik.sexy@pornhub.cock\n");                  // new line
+    printf("Name: Jane Doe\n");                                     // new line
+    printf("Birth Date: 01 , January , 2000\n");                        // new line
+    printf("Adress: 123 Example Road,\"Sample City\"\n");                  // new line, handle critical sings
+    printf("E-mail: jane.doe@example.com\n");                  // new line
     printf("****    ****\t****\t****");                               // tab line
     return 0 ;
 }
