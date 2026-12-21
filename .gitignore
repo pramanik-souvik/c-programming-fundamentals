@@ -1,0 +1,8 @@
+# Build output
+*.o
+*.out
+*.exe
+
+# OS / editor
+.DS_Store
+.vscode/
